@@ -6,7 +6,7 @@ function Home() {
     const [movies, setMovies] = useState([]);
 
     useEffect(() => {
-        fetch('https://api.themoviedb.org/3/movie/popular?api_key=2488d4e240b70a454a48bd1ca019e13d')
+        fetch(`https://api.themoviedb.org/3/movie/popular?api_key=${import.meta.env.VITE_API_KEY}`)
             .then(res => res.json())
             .then(data => setMovies(data.results));
     }, []);

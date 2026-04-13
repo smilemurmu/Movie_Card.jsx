@@ -7,7 +7,7 @@ function Search() {
   const [movies, setMovies] = useState([]);
 
   const searchMovies = () => {
-    fetch(`https://api.themoviedb.org/3/search/movie?api_key=2488d4e240b70a454a48bd1ca019e13d&query=${query}`)
+    fetch(`https://api.themoviedb.org/3/search/movie?api_key=${import.meta.env.VITE_API_KEY}&query=${query}`)
       .then(res => res.json())
       .then(data => setMovies(data.results));
   };

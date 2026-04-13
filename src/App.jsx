@@ -1,11 +1,11 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
-import Home from './pages/Home';
-import Favorites from './pages/Favorites';
+import Home from './Pages/Home';
+import Favorites from './Pages/Favorites';
 import Categories from './pages/Categories';
-import Category from './pages/Category';
-import MovieDetails from './pages/MovieDetails';
-import Search from './pages/Search';
+import Category from './Pages/Category';
+import MovieDetails from './Pages/MovieDetails';
+import Search from './Pages/Search';
 
 import Navbar from './components/Navbar';
 

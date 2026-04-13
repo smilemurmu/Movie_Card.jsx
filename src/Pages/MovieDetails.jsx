@@ -7,7 +7,7 @@ function MovieDetails() {
     const [movie, setMovie] = useState(null);
 
     useEffect(() => {
-  fetch(`https://api.themoviedb.org/3/movie/${id}?api_key=2488d4e240b70a454a48bd1ca019e13d`)
+  fetch(`https://api.themoviedb.org/3/movie/${id}?api_key=${import.meta.env.VITE_API_KEY}`)
     .then(res => res.json())
     .then(data => {
       console.log("API DATA:", data); // 👈 ADD THIS
